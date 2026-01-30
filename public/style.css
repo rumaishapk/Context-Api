@@ -1,0 +1,30 @@
+body {
+  background-color: brown;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+.input {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 27px;
+}
+.username {
+  border-radius: 25px;
+  padding: 25px;
+  color: white;
+  cursor: pointer;
+  background-color: white;
+}
+.password {
+  border-radius: 25px;
+  padding: 25px;
+  font-size: medium;
+  cursor: pointer;
+}
+.login {
+  border-radius: 25px;
+  padding: 25px;
+  cursor: pointer;
+}
